@@ -64,7 +64,7 @@ class DemoBusRepository implements BusRepository {
         arrival: time.$2,
         price: 25.0 + (i % 5) * 5,
         // Demo image. Falls back to a gradient if it fails to load.
-        imageUrl: 'https://picsum.photos/seed/bus${i + 1}/600/300',
+        imageUrl: 'https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=800',
         seats: seats,
       );
     });

@@ -26,21 +26,21 @@ class ProfileScreen extends StatelessWidget {
             gradient: AppColors.headerGradient,
             borderRadius: BorderRadius.vertical(bottom: Radius.circular(28)),
           ),
-          child: Column(
+          child: const Column(
             children: [
-              const CircleAvatar(
+              CircleAvatar(
                 radius: 42,
                 backgroundColor: Colors.white,
                 child: Icon(Icons.person_rounded,
                     size: 48, color: AppColors.primary),
               ),
-              const SizedBox(height: 12),
-              const Text(_name,
+              SizedBox(height: 12),
+              Text(_name,
                   style: TextStyle(
                       color: Colors.white,
                       fontSize: 22,
                       fontWeight: FontWeight.w800)),
-              const Text(_email, style: TextStyle(color: Colors.white70)),
+              Text(_email, style: TextStyle(color: Colors.white70)),
             ],
           ),
         ),
